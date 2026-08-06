@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kareem | Smart Delivery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <h1 class="logo">Kareem</h1>
+      <a href="#signup" class="btn btn-outline">Get Started</a>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">FAST • RELIABLE • SIMPLE</p>
+      <h2>Deliver more, stress less.</h2>
+      <p class="subtitle">
+        Kareem helps businesses and individuals schedule deliveries in minutes with
+        live tracking and transparent pricing.
+      </p>
+      <div class="hero-actions">
+        <a href="#signup" class="btn">Start Free</a>
+        <button class="btn btn-ghost" id="learnMoreBtn">Learn More</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="features container" id="features">
+      <article class="card">
+        <h3>Instant Booking</h3>
+        <p>Schedule pickups in under a minute with our easy-to-use dashboard.</p>
+      </article>
+      <article class="card">
+        <h3>Live Tracking</h3>
+        <p>Track every order in real time and keep your customers informed.</p>
+      </article>
+      <article class="card">
+        <h3>Affordable Rates</h3>
+        <p>Get clear pricing and only pay for what you ship—no hidden fees.</p>
+      </article>
+    </section>
+
+    <section class="cta" id="signup">
+      <div class="container cta-content">
+        <h3>Ready to simplify your deliveries?</h3>
+        <form id="signupForm" class="signup-form" novalidate>
+          <label for="email" class="sr-only">Email address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn">Join Waitlist</button>
+        </form>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kareem. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
